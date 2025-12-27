@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/new/prefix1">
+        <file>ostin_fav_512x512.ico</file>
+        <file>ostin_logo.png</file>
+    </qresource>
+</RCC>

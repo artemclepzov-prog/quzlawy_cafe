@@ -1,0 +1,602 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>ProductFrame</class>
+ <widget class="QMainWindow" name="ProductFrame">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1275</width>
+    <height>867</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Главное окно</string>
+  </property>
+  <property name="windowIcon">
+   <iconset resource="pic.qrc">
+    <normaloff>:/new/prefix1/ostin_fav_512x512.ico</normaloff>:/new/prefix1/ostin_fav_512x512.ico</iconset>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QListWidget" name="LW_ProductList">
+    <property name="geometry">
+     <rect>
+      <x>12</x>
+      <y>124</y>
+      <width>943</width>
+      <height>670</height>
+     </rect>
+    </property>
+    <property name="palette">
+     <palette>
+      <active>
+       <colorrole role="Base">
+        <brush brushstyle="SolidPattern">
+         <color alpha="255">
+          <red>255</red>
+          <green>255</green>
+          <blue>255</blue>
+         </color>
+        </brush>
+       </colorrole>
+      </active>
+      <inactive>
+       <colorrole role="Base">
+        <brush brushstyle="SolidPattern">
+         <color alpha="255">
+          <red>255</red>
+          <green>255</green>
+          <blue>255</blue>
+         </color>
+        </brush>
+       </colorrole>
+      </inactive>
+      <disabled/>
+     </palette>
+    </property>
+    <property name="verticalScrollBarPolicy">
+     <enum>Qt::ScrollBarPolicy::ScrollBarAlwaysOn</enum>
+    </property>
+   </widget>
+   <widget class="QCheckBox" name="CHKB_Size_XS">
+    <property name="geometry">
+     <rect>
+      <x>977</x>
+      <y>302</y>
+      <width>75</width>
+      <height>20</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>12</pointsize>
+     </font>
+    </property>
+    <property name="text">
+     <string>XS</string>
+    </property>
+   </widget>
+   <widget class="QListWidget" name="LW_FilterSettings">
+    <property name="geometry">
+     <rect>
+      <x>959</x>
+      <y>123</y>
+      <width>306</width>
+      <height>671</height>
+     </rect>
+    </property>
+    <property name="palette">
+     <palette>
+      <active>
+       <colorrole role="Base">
+        <brush brushstyle="SolidPattern">
+         <color alpha="255">
+          <red>255</red>
+          <green>255</green>
+          <blue>255</blue>
+         </color>
+        </brush>
+       </colorrole>
+       <colorrole role="Window">
+        <brush brushstyle="SolidPattern">
+         <color alpha="255">
+          <red>118</red>
+          <green>227</green>
+          <blue>131</blue>
+         </color>
+        </brush>
+       </colorrole>
+      </active>
+      <inactive>
+       <colorrole role="Base">
+        <brush brushstyle="SolidPattern">
+         <color alpha="255">
+          <red>255</red>
+          <green>255</green>
+          <blue>255</blue>
+         </color>
+        </brush>
+       </colorrole>
+       <colorrole role="Window">
+        <brush brushstyle="SolidPattern">
+         <color alpha="255">
+          <red>118</red>
+          <green>227</green>
+          <blue>131</blue>
+         </color>
+        </brush>
+       </colorrole>
+      </inactive>
+      <disabled>
+       <colorrole role="Base">
+        <brush brushstyle="SolidPattern">
+         <color alpha="255">
+          <red>118</red>
+          <green>227</green>
+          <blue>131</blue>
+         </color>
+        </brush>
+       </colorrole>
+       <colorrole role="Window">
+        <brush brushstyle="SolidPattern">
+         <color alpha="255">
+          <red>118</red>
+          <green>227</green>
+          <blue>131</blue>
+         </color>
+        </brush>
+       </colorrole>
+      </disabled>
+     </palette>
+    </property>
+   </widget>
+   <widget class="QComboBox" name="CMBB_TypeOfClothes">
+    <property name="geometry">
+     <rect>
+      <x>971</x>
+      <y>178</y>
+      <width>282</width>
+      <height>27</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>12</pointsize>
+     </font>
+    </property>
+    <item>
+     <property name="text">
+      <string>Пиджак</string>
+     </property>
+    </item>
+   </widget>
+   <widget class="QCheckBox" name="CHKB_Size_XL">
+    <property name="geometry">
+     <rect>
+      <x>1169</x>
+      <y>302</y>
+      <width>75</width>
+      <height>20</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>12</pointsize>
+     </font>
+    </property>
+    <property name="text">
+     <string>XL</string>
+    </property>
+   </widget>
+   <widget class="QCheckBox" name="CHKB_Size_XXL">
+    <property name="geometry">
+     <rect>
+      <x>1167</x>
+      <y>342</y>
+      <width>75</width>
+      <height>20</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>12</pointsize>
+     </font>
+    </property>
+    <property name="text">
+     <string>XXL</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_11">
+    <property name="geometry">
+     <rect>
+      <x>16</x>
+      <y>97</y>
+      <width>133</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Comic Sans MS</family>
+      <pointsize>12</pointsize>
+     </font>
+    </property>
+    <property name="text">
+     <string>Сортировать по:</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="BTN_Boys">
+    <property name="geometry">
+     <rect>
+      <x>569</x>
+      <y>94</y>
+      <width>129</width>
+      <height>29</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>12</pointsize>
+     </font>
+    </property>
+    <property name="text">
+     <string>Для мальчиков</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_3">
+    <property name="geometry">
+     <rect>
+      <x>974</x>
+      <y>256</y>
+      <width>80</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>12</pointsize>
+     </font>
+    </property>
+    <property name="text">
+     <string>Размер:</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="BTN_Women">
+    <property name="geometry">
+     <rect>
+      <x>435</x>
+      <y>94</y>
+      <width>129</width>
+      <height>29</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>12</pointsize>
+     </font>
+    </property>
+    <property name="text">
+     <string>Для женщин</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="BTN_ResetFilter">
+    <property name="geometry">
+     <rect>
+      <x>1093</x>
+      <y>82</y>
+      <width>166</width>
+      <height>30</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>12</pointsize>
+     </font>
+    </property>
+    <property name="text">
+     <string>Сбросить фильтры</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_10">
+    <property name="geometry">
+     <rect>
+      <x>19</x>
+      <y>66</y>
+      <width>64</width>
+      <height>16</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Comic Sans MS</family>
+      <pointsize>12</pointsize>
+     </font>
+    </property>
+    <property name="text">
+     <string>Поиск:</string>
+    </property>
+   </widget>
+   <widget class="QCheckBox" name="CHKB_Size_S">
+    <property name="geometry">
+     <rect>
+      <x>977</x>
+      <y>340</y>
+      <width>75</width>
+      <height>20</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>12</pointsize>
+     </font>
+    </property>
+    <property name="text">
+     <string>S</string>
+    </property>
+   </widget>
+   <widget class="QCheckBox" name="CHKB_Size_M">
+    <property name="geometry">
+     <rect>
+      <x>1061</x>
+      <y>302</y>
+      <width>75</width>
+      <height>20</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>12</pointsize>
+     </font>
+    </property>
+    <property name="text">
+     <string>M</string>
+    </property>
+   </widget>
+   <widget class="QListView" name="listView">
+    <property name="geometry">
+     <rect>
+      <x>1</x>
+      <y>2</y>
+      <width>1274</width>
+      <height>816</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="BTN_Girls">
+    <property name="geometry">
+     <rect>
+      <x>701</x>
+      <y>94</y>
+      <width>129</width>
+      <height>29</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>12</pointsize>
+     </font>
+    </property>
+    <property name="text">
+     <string>Для девочек</string>
+    </property>
+   </widget>
+   <widget class="QComboBox" name="CB_CostFilter">
+    <property name="geometry">
+     <rect>
+      <x>148</x>
+      <y>96</y>
+      <width>148</width>
+      <height>24</height>
+     </rect>
+    </property>
+    <property name="currentIndex">
+     <number>0</number>
+    </property>
+    <item>
+     <property name="text">
+      <string>умолчанию</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string>возрастанию цены</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string>убыванию цены</string>
+     </property>
+    </item>
+   </widget>
+   <widget class="QLineEdit" name="LE_Search">
+    <property name="geometry">
+     <rect>
+      <x>79</x>
+      <y>64</y>
+      <width>799</width>
+      <height>29</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>12</pointsize>
+     </font>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="BTN_Men">
+    <property name="geometry">
+     <rect>
+      <x>303</x>
+      <y>94</y>
+      <width>129</width>
+      <height>29</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>12</pointsize>
+     </font>
+    </property>
+    <property name="text">
+     <string>Для мужчин</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="BTN_AddNewClothe">
+    <property name="geometry">
+     <rect>
+      <x>883</x>
+      <y>64</y>
+      <width>130</width>
+      <height>30</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>12</pointsize>
+     </font>
+    </property>
+    <property name="text">
+     <string>Добавить товар</string>
+    </property>
+   </widget>
+   <widget class="QCheckBox" name="CHKB_Size_L">
+    <property name="geometry">
+     <rect>
+      <x>1061</x>
+      <y>342</y>
+      <width>75</width>
+      <height>20</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>12</pointsize>
+     </font>
+    </property>
+    <property name="text">
+     <string>L</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_5">
+    <property name="geometry">
+     <rect>
+      <x>974</x>
+      <y>432</y>
+      <width>80</width>
+      <height>16</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>12</pointsize>
+     </font>
+    </property>
+    <property name="text">
+     <string>Состав</string>
+    </property>
+   </widget>
+   <widget class="QComboBox" name="CMBB_StructureOfClothes">
+    <property name="geometry">
+     <rect>
+      <x>973</x>
+      <y>470</y>
+      <width>279</width>
+      <height>22</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>12</pointsize>
+     </font>
+    </property>
+    <item>
+     <property name="text">
+      <string>Хлопок</string>
+     </property>
+    </item>
+   </widget>
+   <widget class="QLabel" name="label">
+    <property name="geometry">
+     <rect>
+      <x>1</x>
+      <y>1</y>
+      <width>164</width>
+      <height>60</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>9</pointsize>
+     </font>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap resource="pic.qrc">:/new/prefix1/ostin_logo.png</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_2">
+    <property name="geometry">
+     <rect>
+      <x>971</x>
+      <y>142</y>
+      <width>102</width>
+      <height>16</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>12</pointsize>
+     </font>
+    </property>
+    <property name="text">
+     <string>Тип одежды:</string>
+    </property>
+   </widget>
+   <zorder>listView</zorder>
+   <zorder>LW_ProductList</zorder>
+   <zorder>LW_FilterSettings</zorder>
+   <zorder>CMBB_TypeOfClothes</zorder>
+   <zorder>CHKB_Size_XL</zorder>
+   <zorder>CHKB_Size_XXL</zorder>
+   <zorder>label_11</zorder>
+   <zorder>BTN_Boys</zorder>
+   <zorder>label_3</zorder>
+   <zorder>BTN_Women</zorder>
+   <zorder>BTN_ResetFilter</zorder>
+   <zorder>label_10</zorder>
+   <zorder>CHKB_Size_S</zorder>
+   <zorder>CHKB_Size_M</zorder>
+   <zorder>BTN_Girls</zorder>
+   <zorder>CB_CostFilter</zorder>
+   <zorder>LE_Search</zorder>
+   <zorder>BTN_Men</zorder>
+   <zorder>BTN_AddNewClothe</zorder>
+   <zorder>CHKB_Size_L</zorder>
+   <zorder>label_5</zorder>
+   <zorder>CMBB_StructureOfClothes</zorder>
+   <zorder>label</zorder>
+   <zorder>label_2</zorder>
+   <zorder>CHKB_Size_XS</zorder>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1275</width>
+     <height>22</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources>
+  <include location="pic.qrc"/>
+ </resources>
+ <connections/>
+</ui>
